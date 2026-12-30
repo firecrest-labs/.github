@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="772" height="100" viewBox="0 0 772 100" role="img" aria-label="Firecrest Labs">
+<path fill="#FF602B" d="M11 8h45q17 0 26 17H37Q21 25 11 8Z"/>
+<path fill="#09363B" fill-rule="evenodd" d="M2 31h62q16 0 22 14l14 6-14 5Q75 91 36 91H2l21-21h10q20 0 29-17H35Q14 53 2 31ZM74 43a5 5 0 1 0 0 10 5 5 0 1 0 0-10Z"/>
+<path fill="#09363B" d="M3 58h47q-6 7-18 7H10Z"/><g transform="translate(122 15)"><g fill="#09363B" fill-rule="evenodd"><path transform="translate(0 0)" d="M0 0H52V13H15V30H46V43H15V70H0Z"/>
+<path transform="translate(54 0)" d="M3 18H17V70H3ZM3 -2H17V11H3Z"/>
+<path transform="translate(75 0)" d="M4 18H18V28Q23 16 37 17V31Q18 29 18 47V70H4Z"/>
+<path transform="translate(113 0)" d="M54 48H16Q17 60 29 60Q37 60 40 54H54Q49 71 28 71C12 71 2 60 2 44S13 17 28 17Q55 17 54 48ZM16 39H40Q39 28 28 28Q18 28 16 39Z"/>
+<path transform="translate(169 0)" d="M54 38H40Q38 29 29 29C12 29 12 59 29 59Q38 59 40 50H54Q51 71 29 71C-7 71 -7 17 29 17Q51 17 54 38Z"/>
+<path transform="translate(225 0)" d="M4 18H18V28Q23 16 37 17V31Q18 29 18 47V70H4Z"/>
+<path transform="translate(263 0)" d="M54 48H16Q17 60 29 60Q37 60 40 54H54Q49 71 28 71C12 71 2 60 2 44S13 17 28 17Q55 17 54 48ZM16 39H40Q39 28 28 28Q18 28 16 39Z"/>
+<path transform="translate(319 0)" d="M48 34H35Q34 27 25 27C15 27 13 35 23 37L34 39Q49 42 49 54C49 77 3 77 2 53H16C17 64 41 62 34 53C30 49 3 52 3 34C3 12 47 11 48 34Z"/>
+<path transform="translate(370 0)" d="M9 5H23V18H36V30H23V52Q23 60 36 58V70Q9 74 9 54V30H1V18H9Z"/>
+<path transform="translate(431 0)" d="M0 0H15V57H50V70H0Z"/>
+<path transform="translate(483 0)" d="M4 35Q6 17 28 17Q51 17 51 37V70H38V64Q32 71 21 71C-3 71 -5 43 18 40L37 37Q38 28 27 28Q19 28 18 35ZM37 46L23 49C12 51 15 61 24 61Q37 61 37 46Z"/>
+<path transform="translate(538 0)" d="M4 -2H18V24C31 9 57 19 57 44S32 79 18 64V70H4ZM17.5 44C17.5 64 43 64 43 44S17.5 24 17.5 44Z"/>
+<path transform="translate(597 0)" d="M48 34H35Q34 27 25 27C15 27 13 35 23 37L34 39Q49 42 49 54C49 77 3 77 2 53H16C17 64 41 62 34 53C30 49 3 52 3 34C3 12 47 11 48 34Z"/>
+</g></g>
+</svg>
