@@ -6,3 +6,5 @@
 ### From inventory to production
 
 We're building Firecrest to help manufacturers find parts, move them to the line, and see which work orders are ready to start.
+
+[hello@firecrestlabs.com](mailto:hello@firecrestlabs.com)
